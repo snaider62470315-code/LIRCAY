@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Nodu - Tu Centro de Mando Personal">
+  <title>Nodu — Central de Mando</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="nodu-style.css">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="nd-bg-glow nd-glow-1"></div>
+  <div class="nd-bg-glow nd-glow-2"></div>
+  <div class="nd-bg-glow nd-glow-3"></div>
+
+  <div class="nd-app">
+    
+    <!-- Top Header / Greeting -->
+    <header class="nd-header">
+      <div class="nd-greeting-wrap">
+        <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #a8b2d1; margin-bottom: 0.75rem;">Centro de Mando Personal</div>
+        <h1 class="nd-greeting" id="ndGreeting">Empieza el cambio con <span class="nd-accent">Nodu</span></h1>
+        <p class="nd-date" id="ndDate">Lunes, 15 de Marzo</p>
+      </div>
+      <div class="nd-time-wrap">
+        <div class="nd-time" id="ndTime">00:00</div>
+      </div>
+    </header>
+
+    <!-- App Grid -->
+    <main class="nd-main">
+      <h2 class="nd-section-title">Ecosistema</h2>
+      
+      <div class="nd-grid">
+        
+        <!-- App 1: Hábitos Gadzhi -->
+        <a href="habitos.html" class="nd-card" id="cardHabitos">
+          <div class="nd-card-glow"></div>
+          <div class="nd-card-top">
+            <div class="nd-icon-wrap" style="background: linear-gradient(135deg, #10b981, #059669);">
+              <span class="nd-icon">🌿</span>
+            </div>
+            <div class="nd-status" id="statHabitos">Cargando...</div>
+          </div>
+          <div class="nd-card-bottom">
+            <h3 class="nd-card-title">Hábitos Gadzhi</h3>
+            <p class="nd-card-desc">Construye tu mejor versión día a día.</p>
+          </div>
+        </a>
+
+        <!-- App 2: VitalTrack -->
+        <a href="vitaltrack.html" class="nd-card" id="cardVital">
+          <div class="nd-card-glow"></div>
+          <div class="nd-card-top">
+            <div class="nd-icon-wrap" style="background: linear-gradient(135deg, #00f5a0, #00d9f5);">
+              <span class="nd-icon">💪</span>
+            </div>
+            <div class="nd-status" id="statVital">Cargando...</div>
+          </div>
+          <div class="nd-card-bottom">
+            <h3 class="nd-card-title">VitalTrack</h3>
+            <p class="nd-card-desc">Entrenamiento inteligente y métricas corporales.</p>
+          </div>
+        </a>
+
+        <!-- App 3: FlowState / Secuencial -->
+        <a href="seq-task.html" class="nd-card" id="cardFlow">
+          <div class="nd-card-glow"></div>
+          <div class="nd-card-top">
+            <div class="nd-icon-wrap" style="background: linear-gradient(135deg, #a855f7, #ec4899);">
+              <span class="nd-icon">⏳</span>
+            </div>
+            <div class="nd-status" id="statFlow">Cargando...</div>
+          </div>
+          <div class="nd-card-bottom">
+            <h3 class="nd-card-title">FlowState</h3>
+            <p class="nd-card-desc">Trabajo secuencial y recetas de enfoque profundo.</p>
+          </div>
+        </a>
+
+        <!-- App 4: Finanzas 50/30/20 -->
+        <a href="finanzas.html" class="nd-card" id="cardFin">
+          <div class="nd-card-glow"></div>
+          <div class="nd-card-top">
+            <div class="nd-icon-wrap" style="background: linear-gradient(135deg, #f59e0b, #eab308);">
+              <span class="nd-icon">💵</span>
+            </div>
+            <div class="nd-status" id="statFin">Cargando...</div>
+          </div>
+          <div class="nd-card-bottom">
+            <h3 class="nd-card-title">Finanzas</h3>
+            <p class="nd-card-desc">Gestor de ingresos regla 50/30/20.</p>
+          </div>
+        </a>
+
+      </div>
+    </main>
+
+    <footer class="nd-footer">
+      <span>Sistema Central</span>
+      <span class="nd-dot">•</span>
+      <span>Templanza Digital OS</span>
+    </footer>
+
+  </div>
+
+  <script src="nodu-app.js"></script>
+</body>
+</html>
